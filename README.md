@@ -12,6 +12,10 @@
 
 Syah R., Khorshidian Mianaei P., Elveny M., Ahmadian N., Ramdan D., Habibifar R., Davarpanah A. "RETRACTED: A New Hybrid Algorithm for Multi-Objective Reactive Power Planning via FACTS Devices and Renewable Wind Resources." *Sensors* 2021, 21(15), 5246. DOI: [10.3390/s21155246](https://doi.org/10.3390/s21155246). Europe PMC: [PMC8347933](https://europepmc.org/article/PMC/PMC8347933). The Europe PMC record links a retraction notice, *Sensors* 2024, 24(14), 4740 (DOI 10.3390/s24144740).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Tables
 
 Three tables of a reactive-power study of a 12-turbine wind farm and of the IEEE 30-bus system:
@@ -205,7 +209,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This research received no external funding."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
